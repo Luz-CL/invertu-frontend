@@ -1,4 +1,18 @@
 <header class="cabecera">
+  <!-- Solo en celular y tablet: abre el menú lateral -->
+  <button
+    type="button"
+    class="cabecera__hamburguesa"
+    (click)="abrirMenu.emit()"
+    [attr.aria-label]="'compartido.abrirMenu' | translate"
+  >
+    <mat-icon>menu</mat-icon>
+  </button>
+  <a class="cabecera__marca" routerLink="/inicio">
+    <span class="cabecera__marca-icono"><mat-icon>trending_up</mat-icon></span>
+    <span class="cabecera__marca-texto">InvertU</span>
+  </a>
+
   <button
     mat-button
     class="cabecera__idioma"

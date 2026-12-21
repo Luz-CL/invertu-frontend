@@ -1,7 +1,7 @@
 /* US-08: gráficos del mes (Figura 22) */
 .graficos {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -217,6 +217,31 @@
 
 @media (max-width: 900px) {
   .graficos {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Celulares angostos: gráfico circular más pequeño para que entre con su leyenda */
+@media (max-width: 400px) {
+  .grafico {
+    min-width: 0;
+  }
+
+  .dona {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .dona__svg,
+  .dona__centro {
+    width: 110px;
+  }
+
+  .dona__svg {
+    height: 110px;
+  }
+
+  .leyenda {
+    font-size: 0.8rem;
   }
 }

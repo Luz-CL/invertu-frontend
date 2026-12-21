@@ -1,4 +1,4 @@
-import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
+import { Component, inject, output, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { MatIcon } from '@angular/material/icon';
 import { TranslatePipe } from '@ngx-translate/core';
@@ -20,6 +20,9 @@ interface OpcionMenu {
 })
 export class MenuLateral {
   sesion = inject(SesionService);
+
+  /** Celular y tablet: cierra el menú desplegable (botón X o al elegir una opción) */
+  cerrar = output<void>();
 
   // "Deudas" de los mockups NO va: quedó fuera del alcance.
   opciones: OpcionMenu[] = [

@@ -37,7 +37,9 @@
       "aviso": "Pantalla en construcción",
       "responsable": "Responsable",
       "figuras": "Figuras del informe"
-    }
+    },
+    "abrirMenu": "Abrir menú",
+    "cerrarMenu": "Cerrar menú"
   },
   "perfil": {
     "titulo": "Mi Perfil",

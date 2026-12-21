@@ -35,8 +35,13 @@
 
 @media (max-width: 1000px) {
   .movimientos__contenido {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* Las columnas del grid no deben estirarse más que la pantalla */
+.movimientos__principal {
+  min-width: 0;
 }
 
 /* barra de búsqueda y panel de filtros para la US-14 */
@@ -50,6 +55,7 @@
 
 .movimientos__buscador {
   flex: 1;
+  min-width: 0;
 }
 
 .movimientos__panel {
@@ -311,4 +317,25 @@ td.mat-mdc-cell {
 }
 .fila__boton--peligro {
   color: var(--gasto);
+}
+
+/* Responsive: en celular la tabla se desliza de lado dentro de su tarjeta */
+@media (max-width: 700px) {
+  .movimientos__tabla {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .movimientos__tabla table {
+    min-width: 600px;
+  }
+
+  .movimientos__panel {
+    width: auto;
+    left: 0;
+  }
+
+  .movimientos__panel-campos {
+    grid-template-columns: 1fr;
+  }
 }

@@ -4,6 +4,8 @@
 }
 
 .menu {
+  position: relative;
+  overflow-y: auto;
   height: 100%;
   min-height: 100vh;
   box-sizing: border-box;
@@ -85,4 +87,25 @@
   font-size: 16px !important;
   width: 16px !important;
   height: 16px !important;
+}
+
+.menu__cerrar {
+  display: none;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .menu__cerrar {
+    display: grid;
+  }
 }

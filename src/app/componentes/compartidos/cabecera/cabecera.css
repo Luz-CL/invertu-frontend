@@ -65,3 +65,81 @@
 .cabecera__salir {
   color: var(--gasto);
 }
+
+/* Botón ☰ y marca: ocultos en computadora */
+.cabecera__hamburguesa,
+.cabecera__marca {
+  display: none;
+}
+
+.cabecera__hamburguesa {
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: none;
+  color: var(--texto);
+  cursor: pointer;
+}
+
+.cabecera__hamburguesa:hover {
+  background: var(--fondo);
+}
+
+.cabecera__marca {
+  align-items: center;
+  gap: 8px;
+  margin-right: auto;
+  color: var(--texto);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cabecera__marca-icono {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--dorado);
+  color: var(--verde-oscuro);
+}
+
+.cabecera__marca-icono mat-icon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 1024px) {
+  .cabecera {
+    gap: 8px;
+    padding: 0 16px;
+  }
+
+  .cabecera__hamburguesa {
+    display: grid;
+  }
+
+  .cabecera__marca {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .cabecera {
+    padding: 0 8px;
+  }
+
+  /* En celulares pequeños solo se ve el ícono de la marca y el avatar */
+  .cabecera__marca-texto,
+  .cabecera__textos {
+    display: none;
+  }
+
+  .cabecera__usuario {
+    gap: 4px;
+    padding: 4px;
+  }
+}

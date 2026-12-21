@@ -1,4 +1,4 @@
-import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
+import { Component, inject, output, ChangeDetectionStrategy } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { MatIcon } from '@angular/material/icon';
 import { MatButton } from '@angular/material/button';
@@ -31,6 +31,9 @@ export class Cabecera {
   idioma = inject(IdiomaService);
   private dialog = inject(MatDialog);
   private router = inject(Router);
+
+  /** Celular y tablet: botón ☰ que abre el menú lateral desplegable */
+  abrirMenu = output<void>();
 
   /** Figura 99: confirmación de cierre de sesión. Borra la sesión (token) y vuelve al login. */
   confirmarCierreSesion(): void {

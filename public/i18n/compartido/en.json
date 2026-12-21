@@ -36,6 +36,8 @@
       "aviso": "Screen under construction",
       "responsable": "Owner",
       "figuras": "Report figures"
-    }
+    },
+    "abrirMenu": "Open menu",
+    "cerrarMenu": "Close menu"
   }
 }

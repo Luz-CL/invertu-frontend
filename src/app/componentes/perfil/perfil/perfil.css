@@ -212,3 +212,51 @@
   padding: 40px;
   color: #59605a;
 }
+
+/* Responsive: celular y tablet */
+@media (max-width: 900px) {
+  .columnas-info-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .perfil-contenedor {
+    padding: 20px 16px;
+  }
+
+  .cabecera-usuario {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .usuario-info-bloque {
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .avatar-foto {
+    flex-shrink: 0;
+    width: 64px;
+    height: 64px;
+  }
+
+  .usuario-nombre {
+    font-size: 19px;
+  }
+
+  .usuario-correo-sub {
+    word-break: break-all;
+  }
+
+  .columnas-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .beneficios-grid {
+    grid-template-columns: 1fr;
+  }
+}

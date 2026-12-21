@@ -1,7 +1,9 @@
-<div class="layout">
-  <app-menu-lateral class="layout__menu" />
+<div class="layout" [class.layout--menu-abierto]="menuAbierto()">
+  <app-menu-lateral class="layout__menu" (cerrar)="cerrarMenu()" />
+  <!-- Fondo oscuro detrás del menú desplegable (solo celular y tablet) -->
+  <div class="layout__fondo" (click)="cerrarMenu()" aria-hidden="true"></div>
   <div class="layout__principal">
-    <app-cabecera />
+    <app-cabecera (abrirMenu)="abrirMenu()" />
     <main class="layout__contenido">
       <router-outlet />
     </main>
