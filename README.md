@@ -139,12 +139,6 @@ npm install
 npx ng serve
 ```
 
-Abre `http://localhost:4200`. Para apuntar a un backend local, edita `src/environments/environment.development.ts`:
-
-```ts
-apiUrl: 'http://localhost:8080/api/v1'
-```
-
 ---
 
 ## 📂 Repositorios
